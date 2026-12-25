@@ -10,6 +10,12 @@
   --bulma-link: #eee;  /* navbar burger */
 }
 
+.content a {
+  /* Bulma removes the underline but for links inside content it is
+   * better to reactivate it for accessibility. */
+  text-decoration: underline;
+}
+
 span.replace-at {
     /* The span element contains some garbage obfuscation content to be hidden. */
     visibility: hidden;
