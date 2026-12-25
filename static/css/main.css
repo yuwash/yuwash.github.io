@@ -47,3 +47,8 @@ span.replace-at::before {
         );
     background-color: #eeeeee;
 }
+
+.stripe-background mark {
+    /* Light Green same as above; for readability */
+    background-color: rgba(215, 242, 166, 0.5);
+}
